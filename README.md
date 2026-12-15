@@ -1,4 +1,4 @@
-# 🧠 Segmentation Annotation Backend — Home Assignment
+# 🧠 Segmentation Annotation Backend
 
 **Tech Stack:**  
 `Node.js` + `TypeScript` + `Express` + `MongoDB (Mongoose)`
