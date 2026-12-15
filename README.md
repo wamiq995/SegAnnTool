@@ -320,4 +320,4 @@ curl "http://localhost:3000/api/annotations/68e450dc603d05abe89d7940/rank?imageI
 ---
 
 ## 🧾 License
-This project is created for **technical assessment purposes** only.
+This project was created for **technical assessment purposes** only.
